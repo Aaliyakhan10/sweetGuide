@@ -1,11 +1,11 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { useRewardStore } from '@/store/useRewardStore';
-import { generateInsight, getTimeOfDay } from '@/utils/insights';
-import { useSugarStore } from '@/store/useSugarStore';
-import { useUserStore } from '@/store/useUserStore';
-import { Insight, RiskLevel } from '@/types';
+import { useRewardStore } from '../../store/useRewardStore';
+import { generateInsight, getTimeOfDay } from '../../utils/insights';
+import { useSugarStore } from '../../store/useSugarStore';
+import { useUserStore } from '../../store/useUserStore';
+import { Insight, RiskLevel } from '../../types';
 import { useMemo } from 'react';
 
 // Generate sample insights for display

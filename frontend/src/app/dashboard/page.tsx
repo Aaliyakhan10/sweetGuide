@@ -1,11 +1,11 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { useRewardStore } from '@/store/useRewardStore';
-import { useSugarStore } from '@/store/useSugarStore';
-import StreakDisplay from '@/components/StreakDisplay';
-import InsightCard from '@/components/InsightCard';
-import ActionCard from '@/components/ActionCard';
+import { useRewardStore } from '../../store/useRewardStore';
+import { useSugarStore } from '../../store/useSugarStore';
+import StreakDisplay from '../../components/StreakDisplay';
+import InsightCard from '../../components/InsightCard';
+import ActionCard from '../../components/ActionCard';
 
 export default function DashboardPage() {
     const { xp, streak } = useRewardStore();

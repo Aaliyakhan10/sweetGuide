@@ -1,8 +1,8 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { useRewardStore } from '@/store/useRewardStore';
-import { getStreakExpiryHours } from '@/utils/rewards';
+import { useRewardStore } from '../store/useRewardStore';
+import { getStreakExpiryHours } from '../utils/rewards';
 
 export default function StreakDisplay() {
     const { streak, milestones } = useRewardStore();

@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { Action, Insight, StreakMilestone } from '@/types';
+import { Action, Insight, StreakMilestone } from '../types';
 
 interface RewardState {
     xp: number;

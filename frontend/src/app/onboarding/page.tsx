@@ -3,8 +3,8 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useRouter } from 'next/navigation';
-import { useUserStore } from '@/store/useUserStore';
-import { Gender, OnboardingStep } from '@/types';
+import { useUserStore } from '../../store/useUserStore';
+import { Gender, OnboardingStep } from '../../types';
 
 const STEPS: OnboardingStep[] = ['age', 'height', 'weight', 'gender', 'health_sync'];
 

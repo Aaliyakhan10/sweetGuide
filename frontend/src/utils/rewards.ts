@@ -1,4 +1,4 @@
-import { Reward } from '@/types';
+import { Reward } from '../types';
 
 /** Calculate reward XP based on behavioral reinforcement rules */
 export function calculateReward(params: {

@@ -2,10 +2,10 @@
 
 import { useEffect, useState } from 'react';
 import { useRouter, usePathname } from 'next/navigation';
-import BottomNav from '@/components/BottomNav';
-import RewardAnimation from '@/components/RewardAnimation';
-import SugarLogSheet from '@/components/SugarLogSheet';
-import { useUserStore } from '@/store/useUserStore';
+import BottomNav from './BottomNav';
+import RewardAnimation from './RewardAnimation';
+import SugarLogSheet from './SugarLogSheet';
+import { useUserStore } from '../store/useUserStore';
 
 export default function ClientLayout({ children }: { children: React.ReactNode }) {
     const router = useRouter();

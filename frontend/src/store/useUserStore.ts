@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { Gender, OnboardingData } from '@/types';
-import { getDeviceUUID } from '@/utils/uuid';
+import { Gender, OnboardingData } from '../types';
+import { getDeviceUUID } from '../utils/uuid';
 
 interface UserState {
     uuid: string;

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { useRewardStore } from '@/store/useRewardStore';
+import { useRewardStore } from '../store/useRewardStore';
 
 const PARTICLE_COUNT = 20;
 

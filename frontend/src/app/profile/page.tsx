@@ -1,9 +1,9 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { useUserStore } from '@/store/useUserStore';
-import { useRewardStore } from '@/store/useRewardStore';
-import { useSugarStore } from '@/store/useSugarStore';
+import { useUserStore } from '../../store/useUserStore';
+import { useRewardStore } from '../../store/useRewardStore';
+import { useSugarStore } from '../../store/useSugarStore';
 
 export default function ProfilePage() {
     const { age, height, weight, gender, bmi, isLoggedIn, uuid } = useUserStore();

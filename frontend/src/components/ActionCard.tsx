@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { useRewardStore } from '@/store/useRewardStore';
+import { useRewardStore } from '../store/useRewardStore';
 
 export default function ActionCard() {
     const action = useRewardStore((s) => s.currentAction);

@@ -1,4 +1,4 @@
-import { Insight, RiskLevel } from '@/types';
+import { Insight, RiskLevel } from '../types';
 import { v4 as uuidv4 } from 'uuid';
 
 interface InsightContext {

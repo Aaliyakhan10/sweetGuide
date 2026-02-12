@@ -1,8 +1,8 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { useSugarStore } from '@/store/useSugarStore';
-import { SugarType } from '@/types';
+import { useSugarStore } from '../../store/useSugarStore';
+import { SugarType } from '../../types';
 
 const TYPE_ICONS: Record<SugarType, string> = {
     chai: '☕',

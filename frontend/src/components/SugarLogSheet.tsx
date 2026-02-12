@@ -2,13 +2,13 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { SugarType, Intensity } from '@/types';
-import { useSugarStore } from '@/store/useSugarStore';
-import { useRewardStore } from '@/store/useRewardStore';
-import { useUserStore } from '@/store/useUserStore';
-import { calculateReward } from '@/utils/rewards';
-import { generateInsight, getTimeOfDay } from '@/utils/insights';
-import { generateAction } from '@/utils/actions';
+import { SugarType, Intensity } from '../types';
+import { useSugarStore } from '../store/useSugarStore';
+import { useRewardStore } from '../store/useRewardStore';
+import { useUserStore } from '../store/useUserStore';
+import { calculateReward } from '../utils/rewards';
+import { generateInsight, getTimeOfDay } from '../utils/insights';
+import { generateAction } from '../utils/actions';
 
 interface SugarLogSheetProps {
     isOpen: boolean;

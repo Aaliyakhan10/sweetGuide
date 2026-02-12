@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { SugarEvent, SugarType, Intensity } from '@/types';
+import { SugarEvent, SugarType, Intensity } from '../types';
 import { v4 as uuidv4 } from 'uuid';
 
 interface SugarState {
